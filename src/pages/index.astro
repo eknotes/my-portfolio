@@ -1,0 +1,1697 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="EK Dev by Etgar Kurniawan | Portfolio">
+  <header
+    class="sticky top-0 z-50 w-full bg-slate-50/90 backdrop-blur-md border-b border-slate-200"
+  >
+    <nav
+      class="w-full max-w-7xl mx-auto px-6 py-4 flex justify-between items-center relative z-50"
+    >
+      <a
+        href="#home"
+        class="flex items-center gap-3 hover:opacity-80 transition-opacity"
+      >
+        <img
+          src="/logo.png"
+          alt="Etgar Logo"
+          class="h-12 md:h-16 w-auto object-contain"
+        />
+      </a>
+
+      <ul class="hidden md:flex gap-6 text-sm font-medium text-slate-600">
+        <li>
+          <a href="#home" class="hover:text-blue-600 transition-colors">Home</a>
+        </li>
+        <li>
+          <a href="#about" class="hover:text-blue-600 transition-colors"
+            >About</a
+          >
+        </li>
+        <li>
+          <a href="#skills" class="hover:text-blue-600 transition-colors"
+            >Skills</a
+          >
+        </li>
+        <li>
+          <a href="#projects" class="hover:text-blue-600 transition-colors"
+            >Projects</a
+          >
+        </li>
+        <li>
+          <a href="#experience" class="hover:text-blue-600 transition-colors"
+            >Experience</a
+          >
+        </li>
+        <li>
+          <a href="#services" class="hover:text-blue-600 transition-colors"
+            >Services</a
+          >
+        </li>
+        <li>
+          <a href="#contact" class="hover:text-blue-600 transition-colors"
+            >Contact</a
+          >
+        </li>
+      </ul>
+
+      <button
+        id="mobile-menu-btn"
+        class="md:hidden flex flex-col gap-1.5 p-2 focus:outline-none"
+        aria-label="Toggle Menu"
+      >
+        <span
+          class="w-6 h-0.5 bg-slate-800 rounded transition-all duration-300 origin-center"
+        ></span>
+        <span class="w-6 h-0.5 bg-slate-800 rounded transition-all duration-300"
+        ></span>
+        <span
+          class="w-6 h-0.5 bg-slate-800 rounded transition-all duration-300 origin-center"
+        ></span>
+      </button>
+    </nav>
+
+    <div
+      id="mobile-menu"
+      class="fixed inset-0 z-40 bg-slate-50/98 backdrop-blur-xl flex flex-col items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300 h-screen w-screen"
+    >
+      <ul
+        class="flex flex-col items-center gap-10 text-3xl font-semibold text-slate-800"
+      >
+        <li>
+          <a
+            href="#home"
+            class="mobile-link hover:text-blue-600 transition-colors">Home</a
+          >
+        </li>
+        <li>
+          <a
+            href="#about"
+            class="mobile-link hover:text-blue-600 transition-colors">About</a
+          >
+        </li>
+        <li>
+          <a
+            href="#skills"
+            class="mobile-link hover:text-blue-600 transition-colors">Skills</a
+          >
+        </li>
+        <li>
+          <a
+            href="#projects"
+            class="mobile-link hover:text-blue-600 transition-colors"
+            >Projects</a
+          >
+        </li>
+        <li>
+          <a
+            href="#experience"
+            class="mobile-link hover:text-blue-600 transition-colors"
+            >Experience</a
+          >
+        </li>
+        <li>
+          <a
+            href="#services"
+            class="mobile-link hover:text-blue-600 transition-colors"
+            >Services</a
+          >
+        </li>
+        <li>
+          <a
+            href="#contact"
+            class="mobile-link hover:text-blue-600 transition-colors">Contact</a
+          >
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 pb-24">
+    <section
+      id="home"
+      class="py-20 md:py-28 flex flex-col md:flex-row items-center gap-10 min-h-[75vh]"
+    >
+      <div class="flex-[1.2] space-y-6 text-center md:text-left">
+        <div class="flex flex-col gap-1">
+          <span
+            class="text-2xl md:text-3xl font-bold tracking-tight text-slate-900"
+          >
+            Saya,
+          </span>
+          <span
+            class="text-4xl md:text-5xl lg:text-6xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600 leading-tight"
+          >
+            Etgar Kurniawan
+          </span>
+        </div>
+
+        <div
+          class="text-2xl md:text-3xl font-semibold text-slate-700 h-10 flex items-center justify-center md:justify-start gap-2"
+        >
+          I love <span
+            id="typewriter"
+            class="text-blue-600 border-r-4 border-blue-600 pr-2 animate-pulse font-medium"
+          ></span>
+        </div>
+
+        <p
+          class="text-lg md:text-xl text-slate-600 max-w-xl leading-relaxed mx-auto md:mx-0"
+        >
+          Jasa pembuatan website <span class="text-slate-900 font-medium"
+            >Landing Page, CMS, Company Profile,</span
+          > hingga solusi <span class="text-slate-900 font-medium"
+            >Enterprise</span
+          > dengan performa tinggi dan desain eksklusif.
+        </p>
+
+        <div class="flex gap-4 justify-center md:justify-start pt-4">
+          <a
+            href="#projects"
+            class="px-7 py-3.5 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-500/20 text-base"
+            >Lihat Proyek</a
+          >
+          <a
+            href="#contact"
+            class="px-7 py-3.5 bg-white text-slate-700 font-semibold rounded-xl border border-slate-200 hover:bg-slate-50 transition-all shadow-sm text-base"
+            >Hubungi Saya</a
+          >
+        </div>
+      </div>
+
+      <div class="flex-1 w-full flex justify-center md:justify-end">
+        <div
+          class="relative w-full max-w-xl aspect-video rounded-2xl overflow-hidden shadow-xl shadow-slate-200 border border-slate-200 group transition-all duration-500"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-tr from-blue-600/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 pointer-events-none"
+          >
+          </div>
+          <img
+            src="/hero.png"
+            alt="Etgar Kurniawan"
+            class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="about"
+      class="py-24 md:py-32 border-t border-slate-100 scroll-mt-20"
+    >
+      <div class="flex flex-col md:flex-row items-center gap-16">
+        <div
+          class="flex-1 w-full max-w-sm md:max-w-none flex justify-center"
+          data-aos="fade-right"
+        >
+          <div class="relative group">
+            <div
+              class="absolute -bottom-6 -right-6 w-full h-full border-2 border-blue-600 rounded-2xl z-0 group-hover:-bottom-4 group-hover:-right-4 transition-all duration-300"
+            >
+            </div>
+
+            <div
+              class="relative z-10 w-full aspect-[4/5] overflow-hidden rounded-2xl shadow-xl bg-slate-200"
+            >
+              <img
+                src="/profil.png"
+                alt="Profil Etgar Kurniawan"
+                class="w-full h-full object-contain grayscale hover:grayscale-0 transition-all duration-500"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="flex-[1.5] space-y-6" data-aos="fade-left">
+          <div class="space-y-2">
+            <h2
+              class="text-blue-600 font-bold tracking-wider uppercase text-sm"
+            >
+              Tentang Saya
+            </h2>
+            <p class="text-4xl font-extrabold text-slate-900 tracking-tight">
+              Kreativitas Bertemu dengan Kode.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-lg text-slate-600 leading-relaxed">
+            <p>
+              Saya adalah seorang <span class="text-slate-900 font-semibold"
+                >Web Developer & Designer</span
+              > spesialis dalam membangun infrastruktur digital yang efisien. Berbasis
+              di Purbalingga, saya telah membantu berbagai bisnis menghadirkan identitas
+              visual mereka ke dalam dunia web melalui solusi kustom.
+            </p>
+            <p>
+              Misi saya sederhana: memberikan solusi teknologi yang mampu
+              meningkatkan skala bisnis klien, mulai dari pengerjaan <span
+                class="italic">landing page</span
+              > presisi hingga sistem <span class="italic">enterprise</span> yang
+              kompleks.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="skills"
+      class="py-24 md:py-32 border-t border-slate-100 scroll-mt-20"
+    >
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2
+          class="text-blue-600 font-bold tracking-wider uppercase text-sm mb-2"
+        >
+          Keahlian Saya
+        </h2>
+        <h3
+          class="text-4xl md:text-5xl font-extrabold text-slate-950 tracking-tight"
+        >
+          Teknologi & Tools
+        </h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div
+          class="p-8 lg:p-10 bg-white rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div
+            class="w-14 h-14 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-6"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-7 w-7"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+            </svg>
+          </div>
+          <h4 class="text-2xl font-bold text-slate-900 mb-6">Frontend Core</h4>
+          <div class="grid grid-cols-2 gap-3">
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/html5/E34F26"
+                alt="HTML5"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> HTML5
+            </span>
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                alt="CSS3"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> CSS3
+            </span>
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/javascript/F7DF1E"
+                alt="JavaScript"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> JavaScript
+            </span>
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/typescript/3178C6"
+                alt="TypeScript"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> TypeScript
+            </span>
+          </div>
+        </div>
+
+        <div
+          class="p-8 lg:p-10 bg-white rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div
+            class="w-14 h-14 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center mb-6"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-7 w-7"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"
+              ></path>
+            </svg>
+          </div>
+          <h4 class="text-2xl font-bold text-slate-900 mb-6">Frameworks</h4>
+          <div class="grid grid-cols-2 gap-3">
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/astro/FF5D01"
+                alt="Astro"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> Astro
+            </span>
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/react/61DAFB"
+                alt="React"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> React
+            </span>
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/vuedotjs/4FC08D"
+                alt="Vue"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> Vue.js
+            </span>
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/tailwindcss/06B6D4"
+                alt="Tailwind CSS"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> Tailwind
+            </span>
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/alpinedotjs/8BC0D0"
+                alt="Alpine.js"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> Alpine.js
+            </span>
+          </div>
+        </div>
+
+        <div
+          class="p-8 lg:p-10 bg-white rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <div
+            class="w-14 h-14 bg-emerald-50 text-emerald-600 rounded-2xl flex items-center justify-center mb-6"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-7 w-7"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+              ></path>
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+            </svg>
+          </div>
+          <h4 class="text-2xl font-bold text-slate-900 mb-6">CMS & Tools</h4>
+          <div class="grid grid-cols-2 gap-3">
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/wordpress/21759B"
+                alt="WordPress"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> WordPress
+            </span>
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/laravel/FF2D20"
+                alt="Laravel"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> Laravel
+            </span>
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/github/181717"
+                alt="GitHub"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> GitHub
+            </span>
+            <span
+              class="flex items-center justify-start gap-3 px-3 py-2.5 bg-slate-50 text-slate-700 font-medium text-sm md:text-base rounded-lg border border-slate-100 shadow-inner w-full"
+            >
+              <img
+                src="https://cdn.simpleicons.org/vite/646CFF"
+                alt="Vite"
+                class="w-4 h-4 object-contain shrink-0"
+                loading="lazy"
+              /> Vite
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="projects"
+      class="py-24 md:py-32 border-t border-slate-100 scroll-mt-20"
+    >
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2
+          class="text-blue-600 font-bold tracking-wider uppercase text-sm mb-2"
+        >
+          Portfolio
+        </h2>
+        <h3
+          class="text-4xl md:text-5xl font-extrabold text-slate-950 tracking-tight"
+        >
+          Karya Terbaru
+        </h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div
+          class="group bg-white rounded-3xl border border-slate-100 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div class="relative h-60 overflow-hidden bg-slate-50 p-4">
+            <img
+              src="/projects/projects1.png"
+              alt="Company Profile"
+              class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+          </div>
+          <div class="p-8 space-y-5">
+            <h4
+              class="font-bold text-2xl text-slate-900 group-hover:text-blue-600 transition-colors"
+            >
+              Company Profile PT. AEJ
+            </h4>
+            <p class="text-slate-600 leading-relaxed line-clamp-2">
+              Landing page profil perusahaan PT. Abhimata Emas Juara.
+            </p>
+            <button
+              class="open-modal-btn inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 pt-2"
+              data-target="modal-1"
+            >
+              Lihat Detail &rarr;
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="group bg-white rounded-3xl border border-slate-100 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="relative h-60 overflow-hidden bg-slate-50 p-4">
+            <img
+              src="/projects/projects2.png"
+              alt="Portal Ekosistem"
+              class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+          </div>
+          <div class="p-8 space-y-5">
+            <h4
+              class="font-bold text-2xl text-slate-900 group-hover:text-blue-600 transition-colors"
+            >
+              Portal Ekosistem PT. AEJ
+            </h4>
+            <p class="text-slate-600 leading-relaxed line-clamp-2">
+              Portal untuk kumpulan website yang ada di ekosistem PT. Abhimata
+              Emas Juara.
+            </p>
+            <button
+              class="open-modal-btn inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 pt-2"
+              data-target="modal-2"
+            >
+              Lihat Detail &rarr;
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="group bg-white rounded-3xl border border-slate-100 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-500"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <div class="relative h-60 overflow-hidden bg-slate-50 p-4">
+            <img
+              src="/projects/projects3.png"
+              alt="ERP Produksi"
+              class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+          </div>
+          <div class="p-8 space-y-5">
+            <h4
+              class="font-bold text-2xl text-slate-900 group-hover:text-blue-600 transition-colors"
+            >
+              ERP Produksi PT. AEJ
+            </h4>
+            <p class="text-slate-600 leading-relaxed line-clamp-2">
+              Sistem ERP untuk memonitor hasil produksi di PT. Abhimata Emas
+              Juara.
+            </p>
+            <button
+              class="open-modal-btn inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700 pt-2"
+              data-target="modal-3"
+            >
+              Lihat Detail &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="experience"
+      class="py-24 md:py-32 border-t border-slate-100 scroll-mt-20"
+    >
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2
+          class="text-blue-600 font-bold tracking-wider uppercase text-sm mb-2"
+        >
+          Perjalanan Karir
+        </h2>
+        <h3
+          class="text-4xl md:text-5xl font-extrabold text-slate-950 tracking-tight"
+        >
+          Pengalaman
+        </h3>
+      </div>
+
+      <div class="max-w-4xl mx-auto px-4 md:px-0">
+        <div
+          class="relative border-l-2 border-slate-100 md:border-none space-y-12 ml-4 md:ml-0"
+        >
+          <div
+            class="relative flex flex-col md:flex-row gap-8 md:gap-12"
+            data-aos="fade-up"
+          >
+            <div
+              class="hidden md:flex flex-col items-end w-40 shrink-0 pt-2 pr-8 border-r-2 border-slate-100 relative"
+            >
+              <span class="text-slate-900 font-bold text-lg"
+                >2023 - Sekarang</span
+              >
+              <span class="text-slate-500 text-sm">Project-Based</span>
+              <div
+                class="absolute -right-[9px] top-3 w-4 h-4 bg-white border-4 border-blue-600 rounded-full"
+              >
+              </div>
+            </div>
+
+            <div
+              class="md:hidden absolute -left-[25px] top-2 w-4 h-4 bg-white border-4 border-blue-600 rounded-full"
+            >
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl transition-shadow duration-300 w-full ml-4 md:ml-0"
+            >
+              <span
+                class="md:hidden text-blue-600 font-semibold text-sm mb-2 block"
+                >2023 - Sekarang (Project-Based)</span
+              >
+              <h4 class="text-2xl font-bold text-slate-900 mb-1">
+                Freelance Web Developer
+              </h4>
+              <p class="text-slate-500 font-medium mb-6">Independen</p>
+
+              <p class="text-slate-600 leading-relaxed mb-4">
+                Mengembangkan dan memelihara berbagai solusi web kustom untuk
+                klien guna meningkatkan efisiensi operasional dan representasi
+                digital perusahaan.
+              </p>
+              <ul class="space-y-3">
+                <li class="flex items-start gap-3 text-slate-600">
+                  <svg
+                    class="w-6 h-6 text-emerald-500 shrink-0"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    ><path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M5 13l4 4L19 7"></path></svg
+                  >
+                  <span
+                    >Merancang dan membangun sistem ERP Produksi, Portal
+                    Ekosistem, dan Landing Page untuk <strong
+                      >PT. Abhimata Emas Juara</strong
+                    >.</span
+                  >
+                </li>
+                <li class="flex items-start gap-3 text-slate-600">
+                  <svg
+                    class="w-6 h-6 text-emerald-500 shrink-0"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    ><path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M5 13l4 4L19 7"></path></svg
+                  >
+                  <span
+                    >Mengimplementasikan teknologi modern (Laravel, React,
+                    Alpine.js, Tailwind) untuk memastikan performa aplikasi yang
+                    cepat dan responsif.</span
+                  >
+                </li>
+                <li class="flex items-start gap-3 text-slate-600">
+                  <svg
+                    class="w-6 h-6 text-emerald-500 shrink-0"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                    ><path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M5 13l4 4L19 7"></path></svg
+                  >
+                  <span
+                    >Berkolaborasi dengan stakeholder untuk menerjemahkan
+                    kebutuhan bisnis menjadi fitur aplikasi yang fungsional.</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div
+            class="relative flex flex-col md:flex-row gap-8 md:gap-12"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div
+              class="hidden md:flex flex-col items-end w-40 shrink-0 pt-2 pr-8 border-r-2 border-slate-100 relative"
+            >
+              <span class="text-slate-900 font-bold text-lg">2021 - 2023</span>
+              <span class="text-slate-500 text-sm">Eksplorasi</span>
+              <div
+                class="absolute -right-[9px] top-3 w-4 h-4 bg-white border-4 border-slate-300 rounded-full"
+              >
+              </div>
+            </div>
+
+            <div
+              class="md:hidden absolute -left-[25px] top-2 w-4 h-4 bg-white border-4 border-slate-300 rounded-full"
+            >
+            </div>
+
+            <div
+              class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl transition-shadow duration-300 w-full ml-4 md:ml-0 opacity-80 hover:opacity-100 transition-opacity"
+            >
+              <span
+                class="md:hidden text-slate-500 font-semibold text-sm mb-2 block"
+                >2021 - 2023 (Eksplorasi)</span
+              >
+              <h4 class="text-2xl font-bold text-slate-900 mb-1">
+                Eksplorasi & Pembelajaran
+              </h4>
+              <p class="text-slate-500 font-medium mb-4">
+                Otomodidak / Bootcamp
+              </p>
+
+              <p class="text-slate-600 leading-relaxed">
+                Membangun fundamental pemrograman web secara mendalam melalui
+                dokumentasi resmi, kursus online, dan pembuatan proyek personal.
+                Fokus pada penguasaan ekosistem JavaScript, PHP (Laravel), dan
+                desain antarmuka responsif.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="services"
+      class="py-24 md:py-32 border-t border-slate-100 scroll-mt-20"
+    >
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2
+          class="text-blue-600 font-bold tracking-wider uppercase text-sm mb-2"
+        >
+          Layanan
+        </h2>
+        <h3
+          class="text-4xl md:text-5xl font-extrabold text-slate-950 tracking-tight"
+        >
+          Solusi Digital
+        </h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div
+          class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <div
+            class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-8 w-8"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+              ></path>
+            </svg>
+          </div>
+          <h4 class="text-2xl font-bold text-slate-900 mb-4">
+            Company Profile & Landing Page
+          </h4>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            Membangun kehadiran digital perusahaan Anda dengan desain modern,
+            cepat, dan dioptimalkan untuk konversi tinggi.
+          </p>
+          <ul class="space-y-3">
+            <li
+              class="flex items-center gap-3 text-sm font-medium text-slate-700"
+            >
+              <svg
+                class="w-5 h-5 text-blue-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 13l4 4L19 7"></path></svg
+              >
+              Desain Responsif
+            </li>
+            <li
+              class="flex items-center gap-3 text-sm font-medium text-slate-700"
+            >
+              <svg
+                class="w-5 h-5 text-blue-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 13l4 4L19 7"></path></svg
+              >
+              SEO Friendly
+            </li>
+            <li
+              class="flex items-center gap-3 text-sm font-medium text-slate-700"
+            >
+              <svg
+                class="w-5 h-5 text-blue-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 13l4 4L19 7"></path></svg
+              >
+              Performa Ekstra Cepat
+            </li>
+          </ul>
+        </div>
+
+        <div
+          class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div
+            class="w-16 h-16 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-8 w-8"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"
+              ></path>
+            </svg>
+          </div>
+          <h4 class="text-2xl font-bold text-slate-900 mb-4">
+            Web App & Sistem Enterprise
+          </h4>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            Solusi aplikasi berbasis web yang kompleks seperti ERP, Dashboard,
+            dan Portal khusus untuk manajemen operasional bisnis.
+          </p>
+          <ul class="space-y-3">
+            <li
+              class="flex items-center gap-3 text-sm font-medium text-slate-700"
+            >
+              <svg
+                class="w-5 h-5 text-indigo-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 13l4 4L19 7"></path></svg
+              >
+              Keamanan Data
+            </li>
+            <li
+              class="flex items-center gap-3 text-sm font-medium text-slate-700"
+            >
+              <svg
+                class="w-5 h-5 text-indigo-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 13l4 4L19 7"></path></svg
+              >
+              Arsitektur Skalabel
+            </li>
+            <li
+              class="flex items-center gap-3 text-sm font-medium text-slate-700"
+            >
+              <svg
+                class="w-5 h-5 text-indigo-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 13l4 4L19 7"></path></svg
+              >
+              Kustomisasi Fitur Penuh
+            </li>
+          </ul>
+        </div>
+
+        <div
+          class="bg-white p-10 rounded-3xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <div
+            class="w-16 h-16 bg-emerald-50 text-emerald-600 rounded-2xl flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-300"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-8 w-8"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"
+              ></path>
+            </svg>
+          </div>
+          <h4 class="text-2xl font-bold text-slate-900 mb-4">
+            CMS Development
+          </h4>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            Pengembangan website menggunakan Content Management System agar
+            manajemen artikel dan konten dapat dikelola secara mandiri.
+          </p>
+          <ul class="space-y-3">
+            <li
+              class="flex items-center gap-3 text-sm font-medium text-slate-700"
+            >
+              <svg
+                class="w-5 h-5 text-emerald-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 13l4 4L19 7"></path></svg
+              >
+              Dashboard Intuitif
+            </li>
+            <li
+              class="flex items-center gap-3 text-sm font-medium text-slate-700"
+            >
+              <svg
+                class="w-5 h-5 text-emerald-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 13l4 4L19 7"></path></svg
+              >
+              Plugin Kustom (Opsional)
+            </li>
+            <li
+              class="flex items-center gap-3 text-sm font-medium text-slate-700"
+            >
+              <svg
+                class="w-5 h-5 text-emerald-500"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                ><path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 13l4 4L19 7"></path></svg
+              >
+              Panduan Pengelolaan Konten
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="contact"
+      class="py-24 md:py-32 border-t border-slate-100 scroll-mt-20"
+    >
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2
+          class="text-blue-600 font-bold tracking-wider uppercase text-sm mb-2"
+        >
+          Kontak
+        </h2>
+        <h3
+          class="text-4xl md:text-5xl font-extrabold text-slate-950 tracking-tight"
+        >
+          Mari Terhubung
+        </h3>
+        <p class="text-slate-600 mt-4 max-w-2xl mx-auto text-lg">
+          Tertarik untuk berkolaborasi atau memiliki pertanyaan? Jangan ragu
+          untuk menghubungi saya melalui salah satu platform di bawah ini.
+        </p>
+      </div>
+
+      <div
+        class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4 md:px-0"
+        data-aos="fade-up"
+        data-aos-delay="100"
+      >
+        <a
+          href="mailto:etgarkurniawan@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+        >
+          <div
+            class="w-12 h-12 bg-slate-50 flex items-center justify-center rounded-xl shrink-0"
+          >
+            <img
+              src="https://cdn.simpleicons.org/gmail/EA4335"
+              alt="Email"
+              class="w-6 h-6 object-contain"
+              loading="lazy"
+            />
+          </div>
+          <div class="overflow-hidden">
+            <h4 class="font-bold text-slate-900 text-base">Email</h4>
+            <p class="text-sm text-slate-500 truncate">
+              etgarkurniawan@gmail.com
+            </p>
+          </div>
+        </a>
+
+        <a
+          href="https://wa.me/6281999800262"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+        >
+          <div
+            class="w-12 h-12 bg-slate-50 flex items-center justify-center rounded-xl shrink-0"
+          >
+            <img
+              src="https://cdn.simpleicons.org/whatsapp/25D366"
+              alt="WhatsApp"
+              class="w-6 h-6 object-contain"
+              loading="lazy"
+            />
+          </div>
+          <div class="overflow-hidden">
+            <h4 class="font-bold text-slate-900 text-base">WhatsApp</h4>
+            <p class="text-sm text-slate-500 truncate">+62 819 9980 0262</p>
+          </div>
+        </a>
+
+        <a
+          href="https://linkedin.com/in/etgarnotes"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+        >
+          <div
+            class="w-12 h-12 bg-slate-50 flex items-center justify-center rounded-xl shrink-0"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
+              alt="LinkedIn"
+              class="w-6 h-6 object-contain"
+              loading="lazy"
+            />
+          </div>
+          <div class="overflow-hidden">
+            <h4 class="font-bold text-slate-900 text-base">LinkedIn</h4>
+            <p class="text-sm text-slate-500 truncate">/in/etgarnotes</p>
+          </div>
+        </a>
+
+        <a
+          href="https://instagram.com/etgar_notes"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+        >
+          <div
+            class="w-12 h-12 bg-slate-50 flex items-center justify-center rounded-xl shrink-0"
+          >
+            <img
+              src="https://cdn.simpleicons.org/instagram/E4405F"
+              alt="Instagram"
+              class="w-6 h-6 object-contain"
+              loading="lazy"
+            />
+          </div>
+          <div class="overflow-hidden">
+            <h4 class="font-bold text-slate-900 text-base">Instagram</h4>
+            <p class="text-sm text-slate-500 truncate">@etgar_notes</p>
+          </div>
+        </a>
+
+        <a
+          href="https://facebook.com/etgarkurniawan.9"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+        >
+          <div
+            class="w-12 h-12 bg-slate-50 flex items-center justify-center rounded-xl shrink-0"
+          >
+            <img
+              src="https://cdn.simpleicons.org/facebook/1877F2"
+              alt="Facebook"
+              class="w-6 h-6 object-contain"
+              loading="lazy"
+            />
+          </div>
+          <div class="overflow-hidden">
+            <h4 class="font-bold text-slate-900 text-base">Facebook</h4>
+            <p class="text-sm text-slate-500 truncate">etgarkurniawan.9</p>
+          </div>
+        </a>
+
+        <a
+          href="https://x.com/etgar_notes"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-4 p-5 bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+        >
+          <div
+            class="w-12 h-12 bg-slate-50 flex items-center justify-center rounded-xl shrink-0"
+          >
+            <img
+              src="https://cdn.simpleicons.org/x/000000"
+              alt="X (Twitter)"
+              class="w-6 h-6 object-contain"
+              loading="lazy"
+            />
+          </div>
+          <div class="overflow-hidden">
+            <h4 class="font-bold text-slate-900 text-base">X (Twitter)</h4>
+            <p class="text-sm text-slate-500 truncate">@etgar_notes</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <div
+      id="modal-1"
+      class="project-modal fixed inset-0 z-[70] hidden items-center justify-center p-4"
+    >
+      <div
+        class="modal-overlay absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity"
+      >
+      </div>
+      <div
+        class="relative bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl z-10 animate-fade-in"
+      >
+        <button
+          class="close-modal-btn absolute top-6 right-6 text-slate-400 hover:text-slate-900 focus:outline-none bg-slate-100 hover:bg-slate-200 p-2 rounded-full transition-colors"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            ><path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M6 18L18 6M6 6l12 12"></path></svg
+          >
+        </button>
+        <div class="p-8 md:p-10 space-y-6">
+          <div
+            class="h-64 md:h-80 bg-slate-50 rounded-2xl p-4 border border-slate-100"
+          >
+            <img
+              src="/projects/projects1.png"
+              alt="Company Profile"
+              class="w-full h-full object-contain"
+            />
+          </div>
+          <h3 class="text-3xl font-bold text-slate-900">
+            Company Profile PT. Abhimata Emas Juara
+          </h3>
+          <p class="text-slate-600 text-lg leading-relaxed">
+            Website landing page company profile untuk PT. Abhimata Emas Juara.
+            Platform ini dibangun dengan fokus pada performa yang cepat dan
+            antarmuka yang modern untuk merepresentasikan identitas perusahaan
+            secara profesional.
+          </p>
+          <div class="pt-4 border-t border-slate-100">
+            <h4 class="font-semibold text-slate-900 mb-3">
+              Teknologi yang digunakan:
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 text-sm font-medium text-red-700 bg-red-50 rounded-lg"
+                >Laravel</span
+              >
+              <span
+                class="px-3 py-1 text-sm font-medium text-sky-700 bg-sky-50 rounded-lg"
+                >React</span
+              >
+              <span
+                class="px-3 py-1 text-sm font-medium text-teal-700 bg-teal-50 rounded-lg"
+                >Alpine.js</span
+              >
+              <span
+                class="px-3 py-1 text-sm font-medium text-purple-700 bg-purple-50 rounded-lg"
+                >Inertia.js</span
+              >
+              <span
+                class="px-3 py-1 text-sm font-medium text-indigo-700 bg-indigo-50 rounded-lg"
+                >Tailwind CSS</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="modal-2"
+      class="project-modal fixed inset-0 z-[70] hidden items-center justify-center p-4"
+    >
+      <div
+        class="modal-overlay absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity"
+      >
+      </div>
+      <div
+        class="relative bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl z-10 animate-fade-in"
+      >
+        <button
+          class="close-modal-btn absolute top-6 right-6 text-slate-400 hover:text-slate-900 focus:outline-none bg-slate-100 hover:bg-slate-200 p-2 rounded-full transition-colors"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            ><path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M6 18L18 6M6 6l12 12"></path></svg
+          >
+        </button>
+        <div class="p-8 md:p-10 space-y-6">
+          <div
+            class="h-64 md:h-80 bg-slate-50 rounded-2xl p-4 border border-slate-100"
+          >
+            <img
+              src="/projects/projects2.png"
+              alt="Portal Ekosistem"
+              class="w-full h-full object-contain"
+            />
+          </div>
+          <h3 class="text-3xl font-bold text-slate-900">
+            Portal Ekosistem PT. Abhimata Emas Juara
+          </h3>
+          <p class="text-slate-600 text-lg leading-relaxed">
+            Sebuah portal terpusat yang dirancang untuk mengumpulkan dan
+            mengelola berbagai website yang berada di dalam ekosistem PT.
+            Abhimata Emas Juara, memudahkan akses dan navigasi antar sistem.
+          </p>
+          <div class="pt-4 border-t border-slate-100">
+            <h4 class="font-semibold text-slate-900 mb-3">
+              Teknologi yang digunakan:
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 text-sm font-medium text-red-700 bg-red-50 rounded-lg"
+                >Laravel</span
+              >
+              <span
+                class="px-3 py-1 text-sm font-medium text-teal-700 bg-teal-50 rounded-lg"
+                >Alpine.js</span
+              >
+              <span
+                class="px-3 py-1 text-sm font-medium text-indigo-700 bg-indigo-50 rounded-lg"
+                >Tailwind CSS</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="modal-3"
+      class="project-modal fixed inset-0 z-[70] hidden items-center justify-center p-4"
+    >
+      <div
+        class="modal-overlay absolute inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity"
+      >
+      </div>
+      <div
+        class="relative bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl z-10 animate-fade-in"
+      >
+        <button
+          class="close-modal-btn absolute top-6 right-6 text-slate-400 hover:text-slate-900 focus:outline-none bg-slate-100 hover:bg-slate-200 p-2 rounded-full transition-colors"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            ><path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M6 18L18 6M6 6l12 12"></path></svg
+          >
+        </button>
+        <div class="p-8 md:p-10 space-y-6">
+          <div
+            class="h-64 md:h-80 bg-slate-50 rounded-2xl p-4 border border-slate-100"
+          >
+            <img
+              src="/projects/projects3.png"
+              alt="ERP Produksi"
+              class="w-full h-full object-contain"
+            />
+          </div>
+          <h3 class="text-3xl font-bold text-slate-900">
+            ERP Produksi PT. Abhimata Emas Juara
+          </h3>
+          <p class="text-slate-600 text-lg leading-relaxed">
+            Sistem Enterprise Resource Planning (ERP) khusus yang dikembangkan
+            untuk memonitor dan mengelola hasil produksi secara real-time di PT.
+            Abhimata Emas Juara.
+          </p>
+          <div class="pt-4 border-t border-slate-100">
+            <h4 class="font-semibold text-slate-900 mb-3">
+              Teknologi yang digunakan:
+            </h4>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1 text-sm font-medium text-red-700 bg-red-50 rounded-lg"
+                >Laravel</span
+              >
+              <span
+                class="px-3 py-1 text-sm font-medium text-teal-700 bg-teal-50 rounded-lg"
+                >Alpine.js</span
+              >
+              <span
+                class="px-3 py-1 text-sm font-medium text-indigo-700 bg-indigo-50 rounded-lg"
+                >Tailwind CSS</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-white border-t border-slate-100 pt-16 pb-10 mt-20">
+    <div class="max-w-7xl mx-auto px-4 md:px-8">
+      <div
+        class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-12"
+      >
+        <div class="max-w-md">
+          <a
+            href="#home"
+            class="inline-block transition-transform hover:scale-105 duration-300 mb-4"
+          >
+            <img
+              src="/logo.png"
+              alt="Etgar Logo"
+              class="h-16 md:h-20 w-auto object-contain"
+              loading="lazy"
+            />
+          </a>
+          <p class="text-slate-500 text-sm leading-relaxed">
+            Membangun solusi digital inovatif dengan antarmuka yang modern,
+            responsif, dan performa tinggi untuk kebutuhan bisnis Anda.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap md:justify-end gap-x-6 gap-y-3">
+          <a
+            href="#home"
+            class="text-sm font-semibold text-slate-500 hover:text-blue-600 transition-colors underline-offset-4 hover:underline"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="text-sm font-semibold text-slate-500 hover:text-blue-600 transition-colors underline-offset-4 hover:underline"
+            >About</a
+          >
+          <a
+            href="#skills"
+            class="text-sm font-semibold text-slate-500 hover:text-blue-600 transition-colors underline-offset-4 hover:underline"
+            >Skills</a
+          >
+          <a
+            href="#experience"
+            class="text-sm font-semibold text-slate-500 hover:text-blue-600 transition-colors underline-offset-4 hover:underline"
+            >Experience</a
+          >
+          <a
+            href="#services"
+            class="text-sm font-semibold text-slate-500 hover:text-blue-600 transition-colors underline-offset-4 hover:underline"
+            >Services</a
+          >
+          <a
+            href="#projects"
+            class="text-sm font-semibold text-slate-500 hover:text-blue-600 transition-colors underline-offset-4 hover:underline"
+            >Projects</a
+          >
+          <a
+            href="#contact"
+            class="text-sm font-semibold text-slate-500 hover:text-blue-600 transition-colors underline-offset-4 hover:underline"
+            >Contact</a
+          >
+        </div>
+      </div>
+
+      <hr class="border-slate-100 mb-10" />
+
+      <div
+        class="flex flex-col items-center justify-center gap-3 text-slate-500 text-sm font-medium text-center"
+      >
+        <span>&copy; 2026 EK Dev by Etgar Kurniawan. All rights reserved.</span>
+        <span class="flex items-center gap-1.5">
+          Made with
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="text-amber-700"
+          >
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+            <line x1="6" y1="2" x2="6" y2="4"></line>
+            <line x1="10" y1="2" x2="10" y2="4"></line>
+            <line x1="14" y1="2" x2="14" y2="4"></line>
+          </svg>
+          in Purbalingga
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fixed bottom-6 right-6 flex flex-col gap-4 z-[60]">
+    <button
+      id="back-to-top"
+      class="translate-y-20 opacity-0 p-3 bg-slate-900 text-white rounded-full shadow-xl hover:bg-slate-800 transition-all duration-300 focus:outline-none"
+      aria-label="Back to top"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="h-6 w-6"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="Ref 5 10l7-7m0 0l7 7m-7-7v18"></path>
+        <path
+          d="M5 15l7-7 7 7"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"></path>
+      </svg>
+    </button>
+
+    <a
+      href="https://wa.me/6281999800262?text=Halo%20Etgar,%20saya%20tertarik%20dengan%20jasa%20pembuatan%20website%20Anda."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="p-4 bg-[#25D366] text-white rounded-full shadow-xl hover:scale-110 transition-transform duration-300 flex items-center justify-center"
+      aria-label="Chat WhatsApp"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+      >
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.937 3.659 1.432 5.628 1.433h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        ></path>
+      </svg>
+    </a>
+  </div>
+</Layout>
+
+<script>
+  // --- Mobile Menu Logic ---
+  const btn = document.getElementById("mobile-menu-btn");
+  const menu = document.getElementById("mobile-menu");
+  const links = document.querySelectorAll(".mobile-link");
+  const spans = btn?.querySelectorAll("span");
+
+  function toggleMenu() {
+    const isOpen = menu?.classList.contains("opacity-100");
+    if (isOpen) {
+      menu?.classList.remove("opacity-100", "pointer-events-auto");
+      menu?.classList.add("opacity-0", "pointer-events-none");
+      document.body.classList.remove("overflow-hidden");
+      if (spans) {
+        spans[0].classList.remove("rotate-45", "translate-y-2");
+        spans[1].classList.remove("opacity-0");
+        spans[2].classList.remove("-rotate-45", "-translate-y-2");
+      }
+    } else {
+      menu?.classList.remove("opacity-0", "pointer-events-none");
+      menu?.classList.add("opacity-100", "pointer-events-auto");
+      document.body.classList.add("overflow-hidden");
+      if (spans) {
+        spans[0].classList.add("rotate-45", "translate-y-2");
+        spans[1].classList.add("opacity-0");
+        spans[2].classList.add("-rotate-45", "-translate-y-2");
+      }
+    }
+  }
+
+  btn?.addEventListener("click", toggleMenu);
+  links.forEach((link) =>
+    link.addEventListener(
+      "click",
+      () => menu?.classList.contains("opacity-100") && toggleMenu(),
+    ),
+  );
+
+  // --- Typing Effect Logic ---
+  const words = ["Web Development", "Web Design", "WordPress"];
+  let wordIndex = 0;
+  let charIndex = 0;
+  let isDeleting = false;
+  const typewriterElement = document.getElementById("typewriter");
+
+  function typeEffect() {
+    if (!typewriterElement) return;
+    const currentWord = words[wordIndex];
+
+    if (isDeleting) {
+      typewriterElement.textContent = currentWord.substring(0, charIndex - 1);
+      charIndex--;
+    } else {
+      typewriterElement.textContent = currentWord.substring(0, charIndex + 1);
+      charIndex++;
+    }
+
+    let typeSpeed = isDeleting ? 60 : 120;
+    if (!isDeleting && charIndex === currentWord.length) {
+      typeSpeed = 2500;
+      isDeleting = true;
+    } else if (isDeleting && charIndex === 0) {
+      isDeleting = false;
+      wordIndex = (wordIndex + 1) % words.length;
+      typeSpeed = 800;
+    }
+    setTimeout(typeEffect, typeSpeed);
+  }
+
+  if (typewriterElement) setTimeout(typeEffect, 1200);
+
+  // --- Logika Menu Aktif Saat Scroll ---
+  const sections = document.querySelectorAll("section[id]");
+
+  function activeMenu() {
+    let scrollY = window.pageYOffset;
+
+    sections.forEach((current) => {
+      // Melakukan casting ke HTMLElement agar offsetHeight dan offsetTop tersedia
+      const section = current as HTMLElement;
+      const sectionHeight = section.offsetHeight;
+      const sectionTop = section.offsetTop - 150; // Offset untuk header sticky
+      const sectionId = section.getAttribute("id");
+
+      if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+        document
+          .querySelector(`ul li a[href*=${sectionId}]`)
+          ?.classList.add("text-blue-600");
+        document
+          .querySelector(`ul li a[href*=${sectionId}]`)
+          ?.classList.remove("text-slate-600");
+      } else {
+        document
+          .querySelector(`ul li a[href*=${sectionId}]`)
+          ?.classList.remove("text-blue-600");
+        document
+          .querySelector(`ul li a[href*=${sectionId}]`)
+          ?.classList.add("text-slate-600");
+      }
+    });
+  }
+
+  window.addEventListener("scroll", activeMenu);
+
+  // --- Logika Popup/Modal Projects ---
+  const modalBtns = document.querySelectorAll(".open-modal-btn");
+  const modals = document.querySelectorAll(".project-modal");
+  const closeBtns = document.querySelectorAll(".close-modal-btn");
+  const overlays = document.querySelectorAll(".modal-overlay");
+
+  function openModal(id: string) {
+    const modal = document.getElementById(id);
+    if (modal) {
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.classList.add("overflow-hidden");
+    }
+  }
+
+  function closeModal() {
+    modals.forEach((modal) => {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    });
+    document.body.classList.remove("overflow-hidden"); // Aktifkan scroll background
+  }
+
+  modalBtns.forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      const target = (btn as HTMLElement).getAttribute("data-target");
+      if (target) openModal(target);
+    });
+  });
+
+  closeBtns.forEach((btn) => btn.addEventListener("click", closeModal));
+  overlays.forEach((overlay) => overlay.addEventListener("click", closeModal));
+</script>
